@@ -12,7 +12,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![Plugins Repo](https://img.shields.io/badge/Plugins%20Repo-NetherGamesMC%2Fplugins-blue.svg)](https://github.com/NetherGamesMC/plugins)
-[![Minecraft Bedrock](https://img.shields.io/badge/Minecraft%20Bedrock-v1.20.0--v1.26.30-brightgreen.svg)](https://minecraft.net)
+[![Minecraft Bedrock](https://img.shields.io/badge/Minecraft%20Bedrock-v1.20.0--v1.26.70-brightgreen.svg)](https://minecraft.net)
 
 **Official world maps, game arenas, waiting lobbies, and configuration data for the NetherGames Network.**
 
@@ -40,6 +40,7 @@ Following the closure of the server on **June 28th, 2026**, these assets have be
 | `Bedwars`, `Skywars`, `Duels`, `TheBridge`, `Conquests`, `MurderMystery`, `SurvivalGames`, `Meltdown` | `arenas/`, `arenas.yml`, `WaitingLobby/`                                                                      |
 | `MommaSays`, `Soccer`                                                                                 | `arenas/`, `WaitingLobby/`                                                                                    |
 | `UHC`                                                                                                 | `WaitingLobby/` — match worlds are generated at runtime                                                       |
+| `Archive`                                                                                             | Previous original hub worlds and seasonal/event lobby worlds (2017–2022)                                      |
 
 ---
 
